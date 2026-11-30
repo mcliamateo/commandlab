@@ -110,6 +110,7 @@ export const projects: Project[] = [
     description: 'Dues and community tools for the Home Owners Association of Felicidad Village 1.',
     logo: '/projects/fv1hoa.svg',
     tile: 'light',
+    url: 'https://fv1hoa.vercel.app',
   },
   {
     name: 'Pasahi',
