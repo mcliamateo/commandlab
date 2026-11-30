@@ -4,7 +4,7 @@ import { Corners, Logo } from '~/components/brand'
 import { Chain } from '~/components/site/chain'
 import { ContactCard } from '~/components/site/contact-card'
 import { ProjectCard } from '~/components/site/project-card'
-import { ServiceCard } from '~/components/site/service-card'
+import { ServiceIndex } from '~/components/site/service-index'
 import { TerminalHero } from '~/components/site/terminal-hero'
 import { projects, services, siteDefaults } from '~/lib/site-defaults'
 
@@ -38,23 +38,21 @@ function HomePage() {
         </Container>
       </div>
 
-      {/* Services (cafe: "Customer favourites" grid) */}
+      {/* Services: terminal-style directory listing */}
       <section>
         <Container size="lg">
           <div className="section-head">
             <div>
               <h2>What we do</h2>
-              <p className="dimmed">Five services, from circuit boards to AI.</p>
+              <p className="dimmed">
+                <span className="cyan">$</span> ls services/ &middot; five services, from circuit boards to AI
+              </p>
             </div>
             <Link to="/services" className="btn btn-ghost">
               All services
             </Link>
           </div>
-          <div className="cards">
-            {services.map((s) => (
-              <ServiceCard key={s.slug} service={s} />
-            ))}
-          </div>
+          <ServiceIndex services={services} />
         </Container>
       </section>
 
