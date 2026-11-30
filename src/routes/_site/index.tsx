@@ -44,7 +44,7 @@ function HomePage() {
           <div className="section-head">
             <div>
               <h2>What we do</h2>
-              <p className="dimmed">Five services, one team, from hardware to software.</p>
+              <p className="dimmed">Five services, from circuit boards to AI.</p>
             </div>
             <Link to="/services" className="btn btn-ghost">
               All services
@@ -89,8 +89,8 @@ function HomePage() {
                 to software
               </h2>
               <p className="dimmed" style={{ maxWidth: 440, marginTop: 12 }}>
-                Thirty seconds on who we are and what we build. We solve problems, whether the answer is a circuit
-                board, a web app or an AI model.
+                A thirty-second overview of who we are and what we build. Some problems need a circuit board, some
+                need a web app, and some need an AI model.
               </p>
             </div>
             <div className="video-wrap framed cyan-corners">

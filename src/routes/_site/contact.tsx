@@ -12,7 +12,7 @@ function ContactPage() {
     <Container size="md" py={80}>
       <h1 className="page-title">Get in touch</h1>
       <p className="lead" style={{ marginBottom: 40 }}>
-        Tell us what's slowing your business down, from a device that needs firmware to a system that needs building.
+        Tell us what's slowing your business down: a device that needs firmware, or a system that needs building.
       </p>
       <div style={{ maxWidth: 480 }}>
         <ContactCard />

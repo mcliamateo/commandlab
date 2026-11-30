@@ -13,7 +13,7 @@ function ProjectsPage() {
     <Container size="lg" py={80}>
       <h1 className="page-title">What we've built</h1>
       <p className="lead" style={{ marginBottom: 40 }}>
-        Systems we've designed, built and run for real businesses and communities.
+        Systems we've built and still run for businesses and communities.
       </p>
       <div className="logo-strip">
         {projects.map((p) => (

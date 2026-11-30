@@ -12,22 +12,22 @@ export const siteDefaults = {
     line1Bold: 'problems',
     cycle: ['hardware', 'software', 'solutions'],
     subtitle:
-      'Tech solutions for your business, from the devices on your counter to the software in the cloud.',
+      'Devices, software and cloud systems for your business, built and supported by one team.',
   },
   about: {
     title: 'About CommandLab',
-    body: 'CommandLab is a tech solutions start-up that works across the whole stack. We design and build the devices, the systems and the software a business runs on, and we keep them running after launch.',
+    body: 'CommandLab is a start-up that builds across the whole stack. We design and build the devices, systems and software a business runs on, and we keep them running after launch.',
     chain: ['Hardware', 'Firmware', 'Systems', 'Software', 'AI'],
     nameOrigin:
-      'CommandLab takes its name from the command line, where every system we build begins. In the AI era, that interface has become a powerful way to turn intent into working software.',
+      'CommandLab takes its name from the command line, where every system we build begins. Today you can also describe what you want in that same interface and get working software back.',
   },
   origins: {
     title: 'Where we started',
-    body: 'CommandLab was founded by former Mapúa University students in the Philippines who share a passion for prototyping and embedded systems. The team began as PROTOCRAST, a group of Mapuans who were also officers of Mapúa-ICpEP.SE, and today it designs and builds hardware and software solutions, alongside side projects of its own.',
+    body: 'CommandLab was founded by former Mapúa University students in the Philippines who enjoy prototyping and embedded systems. The team began as PROTOCRAST, a group of Mapuans who were also officers of Mapúa-ICpEP.SE. Today it builds hardware and software for clients, and it also runs side projects of its own.',
     people: [
       {
         name: 'Mc Liam Mateo',
-        note: 'Mc Liam Mateo is a Computer Engineer who earned his Bachelor of Science in Computer Engineering, specializing in Embedded Systems, from Mapúa University. During his university years, he served as President of Mapúa-ICpEP.SE and as a member of its Board of Directors, while also representing Mapúa University as a football player in the NCAA. His professional experience includes roles as an Associate Software Engineer, Mid-Level Mobile Developer, and Embedded Software Engineer. He is currently one of the founders of CommandLab, a technology venture focused on software development, digital platforms, and business solutions. Beyond technology, he is also an entrepreneur and business owner behind Liam\'s Cafe and Liam\'s Grill. In football, he is the founder of Bagani Football Academy, a private academy dedicated to structured player development, and Villagers Football Club (VFC), a community-based football club that promotes accessibility, participation, and growth through the sport. Through his work in technology, entrepreneurship, and sports, he continues to combine engineering, leadership, and community involvement to create opportunities and make a meaningful impact.',
+        note: 'Mc Liam Mateo is a Computer Engineer who earned his Bachelor of Science in Computer Engineering, specializing in Embedded Systems, from Mapúa University. During his university years, he served as President of Mapúa-ICpEP.SE and as a member of its Board of Directors, while also representing Mapúa University as a football player in the NCAA. His professional experience includes roles as an Associate Software Engineer, Mid-Level Mobile Developer, and Embedded Software Engineer. He is currently one of the founders of CommandLab, a technology venture focused on software development, digital platforms, and business solutions. Beyond technology, he is also an entrepreneur and business owner behind Liam\'s Cafe and Liam\'s Grill. In football, he is the founder of Bagani Football Academy, a private academy dedicated to structured player development, and Villagers Football Club (VFC), a community-based football club that promotes accessibility, participation, and growth through the sport. He works across engineering, business and community football.',
         linkedin: 'https://www.linkedin.com/in/mc-liam-mateo-9b1776200/',
         github: 'https://github.com/mcliamateo',
         photo: '/about/mc-liam-mateo.png',
@@ -59,11 +59,11 @@ export type ServiceIcon = 'business' | 'fullstack' | 'embedded' | 'it' | 'ai'
 export type Service = { slug: string; title: string; caption: string; icon: ServiceIcon }
 
 export const services: Service[] = [
-  { slug: 'business-solutions', title: 'Business Solutions', caption: 'Practical solutions for how your business runs.', icon: 'business' },
-  { slug: 'full-stack-development', title: 'Full-Stack Development', caption: 'Front end, back end and everything between.', icon: 'fullstack' },
-  { slug: 'embedded-systems', title: 'Embedded Systems', caption: 'Firmware and devices that run on their own.', icon: 'embedded' },
-  { slug: 'it-solutions', title: 'IT Solutions', caption: 'Support and systems that keep you running.', icon: 'it' },
-  { slug: 'ai-engineering', title: 'AI Engineering', caption: 'Intelligent systems, designed and built.', icon: 'ai' },
+  { slug: 'business-solutions', title: 'Business Solutions', caption: 'Software and systems for how your business runs day to day.', icon: 'business' },
+  { slug: 'full-stack-development', title: 'Full-Stack Development', caption: 'Web and mobile apps, from the interface to the database.', icon: 'fullstack' },
+  { slug: 'embedded-systems', title: 'Embedded Systems', caption: 'Firmware for devices that have to work on their own.', icon: 'embedded' },
+  { slug: 'it-solutions', title: 'IT Solutions', caption: 'Support and maintenance to keep your systems running.', icon: 'it' },
+  { slug: 'ai-engineering', title: 'AI Engineering', caption: 'AI models and features built into your products and workflows.', icon: 'ai' },
 ]
 
 export const getService = (slug: string) => services.find((s) => s.slug === slug)

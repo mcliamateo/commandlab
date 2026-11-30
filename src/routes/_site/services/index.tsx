@@ -13,7 +13,7 @@ function ServicesPage() {
     <Container size="lg" py={80}>
       <h1 className="page-title">Our services</h1>
       <p className="lead" style={{ marginBottom: 40 }}>
-        Five services, one team, from hardware to software.
+        Pick a service to see what we do, or get in touch and we will point you to the right one.
       </p>
       <div className="cards">
         {services.map((s) => (
