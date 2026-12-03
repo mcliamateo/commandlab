@@ -15,7 +15,7 @@
   --bracket: var(--ring);
   --surface: var(--accent);
   --cyan: var(--foreground);
-  --magenta: #ff00ff;
+  --blink: #21d3f5;
   --paper: #f4f4f2;
   --dot: rgba(0, 0, 0, .25);
   color-scheme: light;
@@ -49,9 +49,9 @@ p { text-wrap: pretty; }
 
 
 @keyframes cl-blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
-/* Blinking elements (logo bar, prompt, cursors) are magenta in both themes. */
-.blink { animation: cl-blink 1.1s steps(1, end) infinite; color: var(--magenta); fill: var(--magenta); }
-.cursor { display: inline-block; width: .5em; height: .9em; background: var(--magenta); vertical-align: -.05em; margin-left: .12em; }
+/* Blinking elements (logo bar, prompt, cursors) are the logo cyan (#21d3f5) in both themes. */
+.blink { animation: cl-blink 1.1s steps(1, end) infinite; color: var(--blink); fill: var(--blink); }
+.cursor { display: inline-block; width: .5em; height: .9em; background: var(--blink); vertical-align: -.05em; margin-left: .12em; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 100; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
